@@ -16,7 +16,7 @@ const HeroSection = ({ scrollToComponent}) => {
   return (
     <Container maxWidth="lg" 
     style={{ 
-      paddingTop: '200px', paddingBottom: '32px',  textAlign: 'center', paddingTop: '50px'
+      paddingBottom: '32px',  textAlign: 'center', paddingTop: '50px'
        }}>
         <div style={{
         position: 'absolute',

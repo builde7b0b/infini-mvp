@@ -3,7 +3,6 @@ import { Divider, Box, Typography, Grid, Card, CardContent, CardActions, Button 
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import StarIcon from '@mui/icons-material/Star'; // For the 'Most Popular' icon
-import NotInterestedIcon from '@mui/icons-material/NotInterested';
 import ThumbDownAltIcon from '@mui/icons-material/ThumbDownAlt';
 
 

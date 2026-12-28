@@ -1,5 +1,5 @@
 import React, {useEffect} from 'react';
-import { Grid, Typography, Box } from '@mui/material';
+import { Grid, Box } from '@mui/material';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 

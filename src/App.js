@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import './App.css';
 import HeroSection from './components/Hero';
 import ServiceOverview from './components/ServiceOverview';
@@ -8,7 +7,7 @@ import Integrations from './components/Integrations';
 import ScopeOfWork from './components/ScopeOfWork';
 import CompanyTicker from './components/CompanyTicker';
 import HorizontalScroll from './components/HorizontalScroll';
-import { createTheme, ThemeProvider, Typography } from '@mui/material';
+import { createTheme, ThemeProvider } from '@mui/material';
 import TierComponent from './components/TierComponent';
 import CaseStudiesComponent from './components/CaseStudiesComp';
 import FAQComponent from './components/FAQComponent';
