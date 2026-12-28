@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
 import {Divider,  Tabs, Tab, Box, Typography, Paper } from '@mui/material';
 
-import image1 from '/Users/wealthybeans/GIT/CodeContinuum/code-continuum/src/assets/images/chainbrain.png'
-import chainBrainGif from '/Users/wealthybeans/GIT/CodeContinuum/code-continuum/src/assets/gifs/chaingif.gif';
-import ElvenAIGIf from '/Users/wealthybeans/GIT/CodeContinuum/code-continuum/src/assets/gifs/InnovateWith.codes.gif';
-import challengesGif from '/Users/wealthybeans/GIT/CodeContinuum/code-continuum/src/assets/gifs/challenges.gif';
-import solutionsGif from '/Users/wealthybeans/GIT/CodeContinuum/code-continuum/src/assets/gifs/solutions.gif';
+import chainBrainGif from '../assets/gifs/chaingif.gif';
+import ElvenAIGIf from '../assets/gifs/InnovateWith.codes.gif';
+import challengesGif from '../assets/gifs/challenges.gif';
+import solutionsGif from '../assets/gifs/solutions.gif';
 
 
 const TabPanel = (props) => {

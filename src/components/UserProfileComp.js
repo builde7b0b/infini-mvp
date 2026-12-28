@@ -1,7 +1,5 @@
 import React from 'react';
 import { Box, Grid, Typography, Button, Avatar } from '@mui/material';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import GitHubIcon from '@mui/icons-material/GitHub';
 import headshotimg from '../assets/headshot.jpeg';
 
 

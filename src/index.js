@@ -4,10 +4,22 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+const CicdCostSimulatorPage = React.lazy(() => import('./pages/CicdCostSimulatorPage'));
+
+// Minimal path switch (this branch has no router): /cicd-cost-simulator renders the simulator page.
+const path = window.location.pathname.replace(/\/+$/, '');
+const Page = path === '/cicd-cost-simulator'
+  ? () => (
+      <React.Suspense fallback={<div style={{ minHeight: '60vh' }} aria-busy="true" />}>
+        <CicdCostSimulatorPage />
+      </React.Suspense>
+    )
+  : App;
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Page />
   </React.StrictMode>
 );
 
